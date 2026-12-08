@@ -4,4 +4,4 @@
 [![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/claymoreth/tiny-checkers-01-run-20261201-entry/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
 [![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/claymoreth/tiny-checkers-01-run-20261201-entry/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
 
-A 4 KB checkers engine: alpha-beta with capture quiescence, transposition table, pair-linear evaluation. fixedq5 is v13q5 with the pair-sign bug fixed — the pair residual is added after the side flip. Local ladder (seed-matched, same window): +159 Elo over buggy v13q5.
+A 4 KB checkers engine: alpha-beta with capture quiescence, transposition table, pair-linear evaluation. fixedq5 is v13q5 with the pair-sign bug fixed — the pair residual is added after the side flip. Local ladder (seed-matched, same window): +159 Elo over buggy v13q5. Packed in-session with the kit's makefun compress; the readable source is src.py in this folder. Deterministic: fixed node budgets, no wall clock, no unseeded randomness.
